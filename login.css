@@ -1,0 +1,68 @@
+body {
+  background-color: white;
+  border: 2px solid;
+}
+
+.form-parent {
+  border: 3px solid;
+  display: flex;
+  gap: 1px;
+  justify-content: center;
+  padding: 50px;
+}
+
+.std-form {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  border: 1px solid;
+  border-color: rgb(226, 220, 220);
+  background-color: white;
+  padding: 20px;
+  width: 20%;
+  border-radius: 15px;
+}
+
+.login {
+  display: flex;
+  gap: 1px;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+.to-strt {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0px 10px 20px 0px;
+}
+
+.input-div {
+  color: gray;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px 10px 10px 0px;
+  width: 100%;
+}
+
+.input-div input {
+
+  border-radius: 5px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.log-btn {
+  background-color: rgb(10, 114, 240);
+  color: white;
+  width: 100%;
+  border: none;
+}
+
+.input-sign {
+  display: flex;
+  color: gray;
+}

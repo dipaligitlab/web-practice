@@ -1,0 +1,117 @@
+body {
+  background-color: white;
+}
+
+.form-parent {
+  border: 3px solid;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  align-items: center;
+  padding: 40px;
+}
+
+.std-form {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  border: 2px solid;
+  border-color: black;
+  background-color: white;
+  padding: 40px 80px;
+  width: 50%;
+  border-radius: 10px;
+}
+
+.input-div {
+  /* border: 3px solid; */
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 50%;
+}
+
+.input-div input {
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.input-div label {
+  font-weight: 700;
+}
+
+.input-dept {
+  display: flex;
+}
+
+.input-reg {
+  border: 1px solid;
+  width: 50%;
+  /* height: 600px; */
+}
+
+.sub-btn {
+  background-color: black;
+  color: white;
+  width: 100%;
+}
+
+
+@media (max-width: 768px) {
+  .input-dept {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-parent {
+    border: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    padding: 0px;
+  }
+
+  .std-form {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    border: none;
+    border-color: black;
+    background-color: white;
+    padding: 20px;
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .input-div {
+    /* border: 3px solid; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+  }
+}
+
+.grid-prnt {
+  border: 1px solid;
+  margin-top: 100px;
+  padding: 100px;
+  display: grid;
+  grid-template-columns: 100px 100px 100px 50px;
+  gap: 10px;
+}
+
+.child {
+  border: 2px solid;
+}
+
+nav {
+  border: 1px solid;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
